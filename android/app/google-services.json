@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "499439530319",
+    "project_id": "formini-forum-u-i-b0fo0s",
+    "storage_bucket": "formini-forum-u-i-b0fo0s.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499439530319:android:1d73ca7ca077201f2bd53a",
+        "android_client_info": {
+          "package_name": "com.mycompany.forminiforumui"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "499439530319-e1h0iign0o81pkq1968kg681sho6t1cr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.forminiforumui",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "499439530319-2gq7ugfnvic3gnhrsm6qmk7dvmmpb24e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDG3el8XwHX7257GFOpwr-gPjUet3RBIXc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "499439530319-2gq7ugfnvic3gnhrsm6qmk7dvmmpb24e.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "499439530319-u8jsjd98072oeft5b3g38uuph1h8nh03.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.forminiforumui"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
